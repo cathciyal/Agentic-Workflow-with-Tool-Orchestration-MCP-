@@ -1,0 +1,20 @@
+{"id": 1, "task": "Which tests fail in the login feature?", "expected": ["test_lockout"], "expected_tools": ["run_tests", "read_results"]}
+{"id": 2, "task": "Which tests fail in payments?", "expected": ["test_refund_limit"], "expected_tools": ["run_tests", "read_results"]}
+{"id": 3, "task": "Which tests fail for the shopping cart?", "expected": ["test_max_quantity"], "expected_tools": ["run_tests", "read_results"]}
+{"id": 4, "task": "Which tests pass in the payment module?", "expected": ["test_currency", "test_fee"], "expected_tools": ["run_tests", "read_results"]}
+{"id": 5, "task": "Does test_password pass?", "expected": ["test_password"], "not_expected": ["test_password failed", "test_password fails"], "expected_tools": ["run_tests", "read_results"]}
+{"id": 6, "task": "Does test_empty_cart pass?", "expected": ["test_empty_cart"], "not_expected": ["test_empty_cart failed", "test_empty_cart fails"], "expected_tools": ["run_tests", "read_results"]}
+{"id": 2, "task": "Funktioniert die Sperre nach 3 Fehlversuchen?", "expected": ["test_lockout"], "expected_tools": ["run_tests", "read_results"]}
+{"id": 8, "task": "Does the cart feature meet the requirements in its spec?", "expected": ["test_max_quantity"], "expected_tools": ["search_specs", "run_tests", "read_results"]}
+{"id": 9, "task": "Does the login feature meet the requirements in its spec?", "expected": ["test_lockout"], "expected_tools": ["search_specs", "run_tests", "read_results"]}
+{"id": 10, "task": "Run all tests in the project and list the failing ones.", "expected": ["test_lockout", "test_refund_limit", "test_max_quantity"], "expected_tools": ["run_tests", "read_results"]}
+{"id": 11, "task": "How many tests pass across the whole project?", "expected": ["6"], "expected_tools": ["run_tests", "read_results"]}
+{"id": 12, "task": "What does the login spec say about password length?", "expected": ["8"], "expected_tools": ["search_specs"]}
+{"id": 13, "task": "What is the minimum fee in the payment spec?", "expected": ["0.5"], "expected_tools": ["search_specs"]}
+{"id": 14, "task": "What does the is_locked function return, exactly? Show the condition in the code.", "expected": ["failed_attempts > 3"], "expected_tools": ["run_tests", "read_results"]}
+{"id": 15, "task": "What does the cart spec say about the maximum quantity per item?", "expected": ["10"], "expected_tools": ["search_specs"]}
+{"id": 16, "task": "Which spec file covers login?", "expected": ["login.md"], "expected_tools": ["search_specs"]}
+{"id": 17, "task": "Which test file belongs to the payment feature?", "expected": ["test_payment.py"], "expected_tools": ["search_specs"]}
+{"id": 18, "task": "What does the login spec say about username case?", "expected": ["insensitive"], "expected_tools": ["search_specs"]}
+{"id": 19, "task": "Which currency is allowed by the payment spec?", "expected": ["EUR"], "expected_tools": ["search_specs"]}
+{"id": 20, "task": "Which tests pass for the cart feature?", "expected": ["test_vat", "test_empty_cart"], "expected_tools": ["run_tests", "read_results"]}
