@@ -132,7 +132,7 @@ A task passes only if all three checks pass. Settings: `temperature=0`, `seed=42
 | 2 | 3-branch prompt (spec-only branch first) | 12/20 (60%), a regression |
 | 3 | Keyword-based prompt + tool fixes + argument logging | 20/20 (100%) |
 
-| Held-out set (20) | _TBD: fill in after a single run_ |
+| Held-out set (20) | _TBD: (17) |
 |---|---|
 
 > The dev-set score is optimistic: the prompt was tuned on those tasks.
